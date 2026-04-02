@@ -1,0 +1,17 @@
+Steps 
+1.<working folder>git init 
+<working folder>add some files in this folder
+2.<working folder>git add .  // add new files to local git repo
+ 
+3.<working folder>git commit -m "commit for file1.txt"   // commit to local repo
+	add another file
+4.<working folder> git add . // new file added to local repo
+5.<working folder> git status 
+6.<working folder>git commit -m "commit another file"
+7.<working folder>git log 
+8.<working folder> git remote add origin https://github.com/ranvijaykumarpathak/sap_gitdemo.git  // repo created on github
+7. <working folder> git branch -M main 
+8.<working folder>git push -u origin main  // uploaded local repo to github repo
+add some file
+9.<working folder>  git commit 
+10. <working folder> git push // uploaded local repo to github repo
